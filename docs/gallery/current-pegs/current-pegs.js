@@ -1,9 +1,9 @@
 'use strict';
 (async()=>{
   const $=id=>document.getElementById(id);
-  const families={pegstr:'Pegstr remixes',arrays:'Seat arrays','bin-expansion':'Flat-bottom bins','solder-modules':'Solder station','shaft-holders':'Shaft holders','shaft-sampler':'Shaft sampler',workshop:'Screw dish',accessories:'Removable accessories'};
+  const families={pegstr:'Pegstr remixes',arrays:'Seat arrays','bin-expansion':'Flat-bottom bins','solder-modules':'Solder station','shaft-holders':'Shaft holders','shaft-sampler':'Shaft sampler',workshop:'Screw dish',accessories:'Removable accessories',batteries:'Battery magazines'};
   const pegstrFamilies=['pegstr','arrays','bin-expansion'];
-  const reproFamilies=['solder-modules','shaft-holders','shaft-sampler','workshop','accessories'];
+  const reproFamilies=['solder-modules','shaft-holders','shaft-sampler','workshop','accessories','batteries'];
   const belongs=(row,family)=>family==='all'||(family==='repro'&&reproFamilies.includes(row.family))||(family==='pegstr-all'&&pegstrFamilies.includes(row.family))||(family==='new'&&row.new_design)||(family==='solder-modules'&&row.family==='accessories')||(family==='expansion'?['arrays','bin-expansion'].includes(row.family):family==='screwdriver'?['shaft-holders','shaft-sampler'].includes(row.family):row.family===family);
   let catalog,selected,view='installed';
   function modelView(next){

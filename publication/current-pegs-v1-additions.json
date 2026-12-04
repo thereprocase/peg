@@ -1672,16 +1672,16 @@
     "bytes": 3503941
   },
   "catalog.json": {
-    "sha256": "1bd5ae25d2f41db542d93adf89e12eaab4f6e25c6871cf1c83a6459491d1df3b",
-    "bytes": 130172
+    "sha256": "854ebfc2d41b587b1170c5df9eed3a1685b9d350134d4dbfffcf046e5131e554",
+    "bytes": 141254
   },
   "index.html": {
-    "sha256": "7e6b8c5004ce6215c155e343300efa39804ff3ab6abca57d265affe1f16a3dda",
-    "bytes": 5015
+    "sha256": "7e985a488a92ea7dfdccd1f580a5cac545b997b741f94c0289e1b6c313d741d5",
+    "bytes": 5067
   },
   "current-pegs.js": {
-    "sha256": "694ed7187db61a26a989aaeb9a98a6f33d94b5e8e414a8d91189e6c59fcda78d",
-    "bytes": 6983
+    "sha256": "da7563c9d58fb771b0e76fac76088f0ba5e0b8e50123bff266c6db235de411db",
+    "bytes": 7025
   },
   "current-pegs.css": {
     "sha256": "8b4c6ddd6ffbfb8bf24428bfb6ad8c7024ed954151593f01dff8c3a436b7d0b0",
@@ -2098,5 +2098,85 @@
   "part-hx04__v2__left-cheek__fit-pf02c9-hoop5__print.png": {
     "sha256": "37fb4b63cea574fa3a050e3ef06aae810f45c180ec5c6ca9e198babc51f0bf31",
     "bytes": 115397
+  },
+  "part-battery-aa-magazine__v1__inverted-flat-top__fit-pf02c9-hoop5__installed.glb": {
+    "sha256": "765b9c8f3e50137f6d618a6ab11fd6a7bd857284be1bff5db8b7b0077878217f",
+    "bytes": 684192
+  },
+  "part-battery-aa-magazine__v1__inverted-flat-top__fit-pf02c9-hoop5__installed.png": {
+    "sha256": "e3ff8aed09779d57a08cde9643157abb60c16b790f95ac3044966c983114317a",
+    "bytes": 14255
+  },
+  "part-battery-aa-magazine__v1__inverted-flat-top__fit-pf02c9-hoop5__print.glb": {
+    "sha256": "1fe5c1fcb880b5ca28742db8536e85dda775fcd1038134f6c0de9c2ea18f61e9",
+    "bytes": 684172
+  },
+  "part-battery-aa-magazine__v1__inverted-flat-top__fit-pf02c9-hoop5__print.png": {
+    "sha256": "cb7b5277c13edb2599e0a0ebe440f57ce34b7d24b7a132eb0c07ada2e6696f6c",
+    "bytes": 18691
+  },
+  "part-battery-aa-magazine__v1__inverted-flat-top__fit-pf02c9-hoop5__checks.json": {
+    "sha256": "5de184f680322e233cebcdde0b0b2afe64ed8439f7770bfaad05c09d713045dc",
+    "bytes": 3857
+  },
+  "part-battery-aaa-magazine__v1__inverted-flat-top__fit-pf02c9-hoop5__installed.glb": {
+    "sha256": "e3abf927e548a27cabc3629153f763e714dd7186c972735a32e2f35690a2df1f",
+    "bytes": 686280
+  },
+  "part-battery-aaa-magazine__v1__inverted-flat-top__fit-pf02c9-hoop5__installed.png": {
+    "sha256": "5ad0a09155a0abe82b5f62f3220fc1a6884ad93852564491cb66d44e7c808c64",
+    "bytes": 16949
+  },
+  "part-battery-aaa-magazine__v1__inverted-flat-top__fit-pf02c9-hoop5__print.glb": {
+    "sha256": "e730f2d7aacd7d032bc0123cedaa3c6b7b3b4ab80d3a52885276a39db13c3880",
+    "bytes": 686260
+  },
+  "part-battery-aaa-magazine__v1__inverted-flat-top__fit-pf02c9-hoop5__print.png": {
+    "sha256": "9c11e7b81111375c080a968ae7cb02c09e97ea4ff0cdb5e546dea056644f4aba",
+    "bytes": 21366
+  },
+  "part-battery-aaa-magazine__v1__inverted-flat-top__fit-pf02c9-hoop5__checks.json": {
+    "sha256": "b2e580fb23e7946abe1063f4b97f32c3d58751e525ab884f67b3a63571a6a51c",
+    "bytes": 3863
+  },
+  "part-battery-aa-j-chute__v1__left-cheek__fit-pf02c9-hoop5__installed.glb": {
+    "sha256": "7a612e3a60ec922f2d6fb6cd045dfc164a8e953db77258136b13625c7997cd7a",
+    "bytes": 732068
+  },
+  "part-battery-aa-j-chute__v1__left-cheek__fit-pf02c9-hoop5__installed.png": {
+    "sha256": "6964aee6f49e4da5665147db29d88f2f16720ce8c05a2841d135a01e211a4bd6",
+    "bytes": 25813
+  },
+  "part-battery-aa-j-chute__v1__left-cheek__fit-pf02c9-hoop5__print.glb": {
+    "sha256": "431bd156072ba5a563c37ceafea7a0434215a587779a6936881191dd8964572e",
+    "bytes": 732052
+  },
+  "part-battery-aa-j-chute__v1__left-cheek__fit-pf02c9-hoop5__print.png": {
+    "sha256": "919b8615e02563b85d541370c3d85802b65d0eef92cf1bc9e704c11156da6f5d",
+    "bytes": 17480
+  },
+  "part-battery-aa-j-chute__v1__left-cheek__fit-pf02c9-hoop5__checks.json": {
+    "sha256": "15550d707052562deb200fc8d6a81f121d4626a2bbf45672c4ee6052e19b73ef",
+    "bytes": 6588
+  },
+  "part-battery-aaa-j-chute__v1__left-cheek__fit-pf02c9-hoop5__installed.glb": {
+    "sha256": "c0162ad4b894974c2b9291ca81e97f93e92e75b52836ed80cc78f3c85283b71f",
+    "bytes": 732332
+  },
+  "part-battery-aaa-j-chute__v1__left-cheek__fit-pf02c9-hoop5__installed.png": {
+    "sha256": "79ee19410c90d5408a40cad3919a29fc610309c140aa7d38efc824a8de03a2c8",
+    "bytes": 24112
+  },
+  "part-battery-aaa-j-chute__v1__left-cheek__fit-pf02c9-hoop5__print.glb": {
+    "sha256": "18d3cf5b429e196575e39dbc1b9579c862a715d1641e3d3839c6cadc21b94c57",
+    "bytes": 732316
+  },
+  "part-battery-aaa-j-chute__v1__left-cheek__fit-pf02c9-hoop5__print.png": {
+    "sha256": "2c3d2e34ed7679c43036c7f69c0f7af54b4c664656ad8b3008f60307844314ec",
+    "bytes": 18139
+  },
+  "part-battery-aaa-j-chute__v1__left-cheek__fit-pf02c9-hoop5__checks.json": {
+    "sha256": "e104641217b1d5483c15fc8bee692d098f60785633055c96c626271f69a76990",
+    "bytes": 6598
   }
 }

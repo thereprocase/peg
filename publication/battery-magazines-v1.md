@@ -21,10 +21,15 @@ LR6 / LR03 cells at both size limits rest without interference, sill stops an un
 cell exits clear, front wall stops the next cell. Mesh-built: no STEP. Not sliced, not printed;
 physical fit, dispensing, vibration retention and peg loads remain untested. No job sent to a printer.
 
-### Collection page entry: pending a size decision
+### Collection page entries
 
-`docs` held 1,073,725,110 bytes before this change, 16,714 bytes under the 1 GiB limit that
-`tools/check_final_racks.py` and five other checks assert. Two entries in `gallery/current-pegs`
-need four STL files (11.4 MB) plus four display GLB files and previews, about 20 MB in total. The
-magazines therefore ship as release assets, and `docs` grows only by the front-page link. Adding
-them to the collection page needs about 20 MB moved out of `docs` first.
+Registered on 2026-12-04 by `publication/add_batteries_to_collection.py` as family `batteries`
+(`gallery/current-pegs/?family=batteries`), together with the two J-chute magazines
+(`publication/battery-j-chutes-v1.md`). STL files and the source bundle stay release assets; `docs`
+holds two compact GLB files (about 0.7 MB each), two pictures and one checks file per design.
+
+Room came from `publication/move_named_reference_stls.py`: the 19
+`gallery/downloads/named/*__reference-original.stl` aliases (17,813,045 bytes, byte copies of
+family-path files that stay on the site) moved to release
+`reference-stl-download-names-2026-12-04`, and `release-downloads.js` sends their links there.
+`site_bytes` after both changes: 1,061,779,091 of 1,073,741,824.

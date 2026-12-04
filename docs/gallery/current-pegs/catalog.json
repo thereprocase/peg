@@ -1,7 +1,157 @@
 {
   "schema_version": 1,
-  "expected_count": 47,
+  "expected_count": 51,
   "parts": [
+    {
+      "id": "BATT-AA-V1",
+      "name": "AA battery magazine, 20 cells",
+      "family": "batteries",
+      "version": "v1",
+      "kind": "mounted",
+      "new_design": true,
+      "fit_label": "PF02 #9 / PF07 #5",
+      "pose": "inverted-flat-top",
+      "installed_camera_orbit": "-35deg 68deg auto",
+      "print_bounds_mm": [
+        48.8,
+        70.84,
+        148.5
+      ],
+      "assets": {
+        "installed_glb": "part-battery-aa-magazine__v1__inverted-flat-top__fit-pf02c9-hoop5__installed.glb",
+        "installed_stl": "https://github.com/thereprocase/peg/releases/download/battery-magazines-v1-2026-12-04/part-battery-aa-magazine__v1__inverted-flat-top__fit-pf02c9-hoop5__installed.stl",
+        "installed_png": "part-battery-aa-magazine__v1__inverted-flat-top__fit-pf02c9-hoop5__installed.png",
+        "print_glb": "part-battery-aa-magazine__v1__inverted-flat-top__fit-pf02c9-hoop5__print.glb",
+        "print_stl": "https://github.com/thereprocase/peg/releases/download/battery-magazines-v1-2026-12-04/part-battery-aa-magazine__v1__inverted-flat-top__fit-pf02c9-hoop5__print-inverted-flat-top.stl",
+        "print_png": "part-battery-aa-magazine__v1__inverted-flat-top__fit-pf02c9-hoop5__print.png",
+        "preview_png": "part-battery-aa-magazine__v1__inverted-flat-top__fit-pf02c9-hoop5__installed.png",
+        "checks": "part-battery-aa-magazine__v1__inverted-flat-top__fit-pf02c9-hoop5__checks.json",
+        "cad_bundle": "https://github.com/thereprocase/peg/releases/download/battery-magazines-v1-2026-12-04/battery-magazines__v1__cad-source-and-review.zip"
+      },
+      "extra_downloads": [],
+      "notes": {
+        "orientation": "Print upside down on the flat top face. Two enclosed vertical shafts of ten AA cells each; cells load at the top and leave through the lower front slot.",
+        "upper_pegs": "Original PF02 #9 upper hooks retained, one upright peg pair per column at X = \u00b112.7 mm.",
+        "supports": "Body overhang screen 0.0 mm\u00b2. The pegs overhang the bed in this pose and need local support behind the mounting face.",
+        "mount": "48.8 mm wide, two grid cells and two mounting columns. 59.9 mm deep and 148.5 mm tall with pegs.",
+        "qualification": "CAD checks pass: one closed solid, nothing behind the rear plane, LR6 cells at both size limits rest without interference, the sill stops an unlifted cell and a lifted cell exits clear. Not sliced or printed; physical fit, dispensing, vibration retention and peg loads are untested.",
+        "status": "CAD checks only \u00b7 unsliced \u00b7 unprinted"
+      },
+      "credit": ""
+    },
+    {
+      "id": "BATT-AAA-V1",
+      "name": "AAA battery magazine, 36 cells",
+      "family": "batteries",
+      "version": "v1",
+      "kind": "mounted",
+      "new_design": true,
+      "fit_label": "PF02 #9 / PF07 #5",
+      "pose": "inverted-flat-top",
+      "installed_camera_orbit": "-35deg 68deg auto",
+      "print_bounds_mm": [
+        48.8,
+        64.84,
+        129.5
+      ],
+      "assets": {
+        "installed_glb": "part-battery-aaa-magazine__v1__inverted-flat-top__fit-pf02c9-hoop5__installed.glb",
+        "installed_stl": "https://github.com/thereprocase/peg/releases/download/battery-magazines-v1-2026-12-04/part-battery-aaa-magazine__v1__inverted-flat-top__fit-pf02c9-hoop5__installed.stl",
+        "installed_png": "part-battery-aaa-magazine__v1__inverted-flat-top__fit-pf02c9-hoop5__installed.png",
+        "print_glb": "part-battery-aaa-magazine__v1__inverted-flat-top__fit-pf02c9-hoop5__print.glb",
+        "print_stl": "https://github.com/thereprocase/peg/releases/download/battery-magazines-v1-2026-12-04/part-battery-aaa-magazine__v1__inverted-flat-top__fit-pf02c9-hoop5__print-inverted-flat-top.stl",
+        "print_png": "part-battery-aaa-magazine__v1__inverted-flat-top__fit-pf02c9-hoop5__print.png",
+        "preview_png": "part-battery-aaa-magazine__v1__inverted-flat-top__fit-pf02c9-hoop5__installed.png",
+        "checks": "part-battery-aaa-magazine__v1__inverted-flat-top__fit-pf02c9-hoop5__checks.json",
+        "cad_bundle": "https://github.com/thereprocase/peg/releases/download/battery-magazines-v1-2026-12-04/battery-magazines__v1__cad-source-and-review.zip"
+      },
+      "extra_downloads": [],
+      "notes": {
+        "orientation": "Print upside down on the flat top face. Three enclosed vertical shafts of twelve AAA cells each; cells load at the top and leave through the lower front slot.",
+        "upper_pegs": "Original PF02 #9 upper hooks retained, one upright peg pair per column at X = \u00b112.7 mm.",
+        "supports": "Body overhang screen 0.0 mm\u00b2. The pegs overhang the bed in this pose and need local support behind the mounting face.",
+        "mount": "48.8 mm wide, two grid cells and two mounting columns. 53.9 mm deep and 129.5 mm tall with pegs.",
+        "qualification": "CAD checks pass: one closed solid, nothing behind the rear plane, LR03 cells at both size limits rest without interference, the sill stops an unlifted cell and a lifted cell exits clear. Not sliced or printed; physical fit, dispensing, vibration retention and peg loads are untested.",
+        "status": "CAD checks only \u00b7 unsliced \u00b7 unprinted"
+      },
+      "credit": ""
+    },
+    {
+      "id": "BATJ-AA-V1",
+      "name": "AA J-chute battery magazine, 10 cells",
+      "family": "batteries",
+      "version": "v1",
+      "kind": "mounted",
+      "new_design": true,
+      "fit_label": "PF02 #9 / PF07 #5",
+      "pose": "left-cheek",
+      "installed_camera_orbit": "-35deg 68deg auto",
+      "print_bounds_mm": [
+        152.16,
+        52.06,
+        74.2
+      ],
+      "assets": {
+        "installed_glb": "part-battery-aa-j-chute__v1__left-cheek__fit-pf02c9-hoop5__installed.glb",
+        "installed_stl": "https://github.com/thereprocase/peg/releases/download/battery-j-chutes-v1-2026-12-04/part-battery-aa-j-chute__v1__left-cheek__fit-pf02c9-hoop5__installed.stl",
+        "installed_png": "part-battery-aa-j-chute__v1__left-cheek__fit-pf02c9-hoop5__installed.png",
+        "print_glb": "part-battery-aa-j-chute__v1__left-cheek__fit-pf02c9-hoop5__print.glb",
+        "print_stl": "https://github.com/thereprocase/peg/releases/download/battery-j-chutes-v1-2026-12-04/part-battery-aa-j-chute__v1__left-cheek__fit-pf02c9-hoop5__print-left-cheek.stl",
+        "print_png": "part-battery-aa-j-chute__v1__left-cheek__fit-pf02c9-hoop5__print.png",
+        "preview_png": "part-battery-aa-j-chute__v1__left-cheek__fit-pf02c9-hoop5__installed.png",
+        "checks": "part-battery-aa-j-chute__v1__left-cheek__fit-pf02c9-hoop5__checks.json",
+        "installed_step": "https://github.com/thereprocase/peg/releases/download/battery-j-chutes-v1-2026-12-04/part-battery-aa-j-chute__v1__left-cheek__fit-pf02c9-hoop5__installed.step",
+        "cad_bundle": "https://github.com/thereprocase/peg/releases/download/battery-j-chutes-v1-2026-12-04/battery-j-chutes__v1__cad-source-and-review.zip"
+      },
+      "extra_downloads": [],
+      "notes": {
+        "orientation": "Print on the left cheek, so the chute section and both 2.0 mm spring leaves lie in the layer plane. Ten AA cells lie across the width, stack in one column and roll down a 30\u00b0 ramp to a front cradle.",
+        "upper_pegs": "Original PF02 #9 upper hooks retained at X = \u00b125.4 mm.",
+        "supports": "Supports only under the four peg connectors. Keep them out of the chute, the 2.2 mm latch gaps and the sight windows. Four or more perimeters make the spring leaves solid.",
+        "mount": "74.2 mm wide, three grid cells and two mounting columns. PF07 #5 cheek hoops sit five rows (127 mm) below the hooks and flex within the print layers.",
+        "qualification": "CAD checks pass: one closed solid, board-side pegs unchanged, zero interference with seated cells at the largest size, latch air gaps of 1.8 mm or more, STEP round trip. Latch forces of about 2 to 5 N are beam estimates. Not sliced or printed; physical fit, the five-row span, latch feel and vibration retention are untested.",
+        "status": "CAD checks only \u00b7 unsliced \u00b7 unprinted"
+      },
+      "credit": ""
+    },
+    {
+      "id": "BATJ-AAA-V1",
+      "name": "AAA J-chute battery magazine, 14 cells",
+      "family": "batteries",
+      "version": "v1",
+      "kind": "mounted",
+      "new_design": true,
+      "fit_label": "PF02 #9 / PF07 #5",
+      "pose": "left-cheek",
+      "installed_camera_orbit": "-35deg 68deg auto",
+      "print_bounds_mm": [
+        155.22,
+        45.96,
+        74.2
+      ],
+      "assets": {
+        "installed_glb": "part-battery-aaa-j-chute__v1__left-cheek__fit-pf02c9-hoop5__installed.glb",
+        "installed_stl": "https://github.com/thereprocase/peg/releases/download/battery-j-chutes-v1-2026-12-04/part-battery-aaa-j-chute__v1__left-cheek__fit-pf02c9-hoop5__installed.stl",
+        "installed_png": "part-battery-aaa-j-chute__v1__left-cheek__fit-pf02c9-hoop5__installed.png",
+        "print_glb": "part-battery-aaa-j-chute__v1__left-cheek__fit-pf02c9-hoop5__print.glb",
+        "print_stl": "https://github.com/thereprocase/peg/releases/download/battery-j-chutes-v1-2026-12-04/part-battery-aaa-j-chute__v1__left-cheek__fit-pf02c9-hoop5__print-left-cheek.stl",
+        "print_png": "part-battery-aaa-j-chute__v1__left-cheek__fit-pf02c9-hoop5__print.png",
+        "preview_png": "part-battery-aaa-j-chute__v1__left-cheek__fit-pf02c9-hoop5__installed.png",
+        "checks": "part-battery-aaa-j-chute__v1__left-cheek__fit-pf02c9-hoop5__checks.json",
+        "installed_step": "https://github.com/thereprocase/peg/releases/download/battery-j-chutes-v1-2026-12-04/part-battery-aaa-j-chute__v1__left-cheek__fit-pf02c9-hoop5__installed.step",
+        "cad_bundle": "https://github.com/thereprocase/peg/releases/download/battery-j-chutes-v1-2026-12-04/battery-j-chutes__v1__cad-source-and-review.zip"
+      },
+      "extra_downloads": [],
+      "notes": {
+        "orientation": "Print on the left cheek, so the chute section and both 2.0 mm spring leaves lie in the layer plane. Fourteen AAA cells lie across the width, stack in one column and roll down a 30\u00b0 ramp to a front cradle.",
+        "upper_pegs": "Original PF02 #9 upper hooks retained at X = \u00b125.4 mm.",
+        "supports": "Supports only under the four peg connectors. Keep them out of the chute, the 2.2 mm latch gaps and the sight windows. Four or more perimeters make the spring leaves solid.",
+        "mount": "74.2 mm wide, three grid cells and two mounting columns. PF07 #5 cheek hoops sit five rows (127 mm) below the hooks and flex within the print layers.",
+        "qualification": "CAD checks pass: one closed solid, board-side pegs unchanged, zero interference with seated cells at the largest size, latch air gaps of 1.8 mm or more, STEP round trip. Latch forces of about 2 to 4 N are beam estimates. Not sliced or printed; physical fit, the five-row span, latch feel and vibration retention are untested.",
+        "status": "CAD checks only \u00b7 unsliced \u00b7 unprinted"
+      },
+      "credit": ""
+    },
     {
       "id": "HX02",
       "name": "Full-depth canted metric hex-key rack",

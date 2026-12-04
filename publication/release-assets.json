@@ -2658,5 +2658,109 @@
   "battery-magazines__v1__cad-source-and-review.zip": {
     "bytes": 4618085,
     "sha256": "ff5f613265501571aaf5cf550fc384736eb4300d0a800ad631561653b419d02e"
+  },
+  "part-arrays-p01-12__v-src288b2b3fbe__pegstr-array-p01-12-small-square-seats__reference-original.stl": {
+    "sha256": "8aa2ba2fe3eef83af3ab757dc03ba66c44a38f1da019a0e8deb58578bea0ff93",
+    "bytes": 888988
+  },
+  "part-arrays-p01-24__v-src276a5c7516__pegstr-array-p01-24-small-square-seats__reference-original.stl": {
+    "sha256": "8aa2ba2fe3eef83af3ab757dc03ba66c44a38f1da019a0e8deb58578bea0ff93",
+    "bytes": 888988
+  },
+  "part-arrays-p01-32__v-src4ed3a74a57__pegstr-array-p01-32-small-square-seats__reference-original.stl": {
+    "sha256": "8aa2ba2fe3eef83af3ab757dc03ba66c44a38f1da019a0e8deb58578bea0ff93",
+    "bytes": 888988
+  },
+  "part-arrays-p01-48__v-srcc87b0346c1__pegstr-array-p01-48-small-square-seats__reference-original.stl": {
+    "sha256": "8aa2ba2fe3eef83af3ab757dc03ba66c44a38f1da019a0e8deb58578bea0ff93",
+    "bytes": 888988
+  },
+  "part-arrays-p09-16__v-src1cc7daf292__pegstr-array-p09-16-round-seats__reference-original.stl": {
+    "sha256": "2224dd8d5163f4ac8e85e77f753d99cbc849eb649d42fbdacd8ebc5bd18d695f",
+    "bytes": 1408117
+  },
+  "part-arrays-p09-36__v-src8230a821c0__pegstr-array-p09-36-round-seats__reference-original.stl": {
+    "sha256": "2224dd8d5163f4ac8e85e77f753d99cbc849eb649d42fbdacd8ebc5bd18d695f",
+    "bytes": 1408117
+  },
+  "part-arrays-p09-48__v-src0e00429f35__pegstr-array-p09-48-round-seats__reference-original.stl": {
+    "sha256": "2224dd8d5163f4ac8e85e77f753d99cbc849eb649d42fbdacd8ebc5bd18d695f",
+    "bytes": 1408117
+  },
+  "part-arrays-p09-72__v-src888ff9ece6__pegstr-array-p09-72-round-seats__reference-original.stl": {
+    "sha256": "2224dd8d5163f4ac8e85e77f753d99cbc849eb649d42fbdacd8ebc5bd18d695f",
+    "bytes": 1408117
+  },
+  "part-pegstr-p01__v2__pegstr-p01-16-small-square-seats__reference-original.stl": {
+    "sha256": "8aa2ba2fe3eef83af3ab757dc03ba66c44a38f1da019a0e8deb58578bea0ff93",
+    "bytes": 888988
+  },
+  "part-pegstr-p02__v2__pegstr-p02-four-square-seats__reference-original.stl": {
+    "sha256": "1fae186022975fad0e0156291f742b50bfe6bbde905a8b507b89aa9a2da42c7f",
+    "bytes": 529876
+  },
+  "part-pegstr-p03__v2__pegstr-p03-twin-rectangular-seats__reference-original.stl": {
+    "sha256": "4f9c883771d2d2062de9a344be345587cf93e07c5e3a95d39da6a0c21df95345",
+    "bytes": 694131
+  },
+  "part-pegstr-p04__v2__pegstr-p04-windscreen-tool-cradle__reference-original.stl": {
+    "sha256": "ddd16b84275290fca36a642d13b1e02c0eb750c1959c1e6023c7962d3060ed5a",
+    "bytes": 539806
+  },
+  "part-pegstr-p05__v2__pegstr-p05-mt2-holder__reference-original.stl": {
+    "sha256": "272eb70c86bc994cdd65a745cbab449a62048d8688202cb2f60b18cdbc85cf52",
+    "bytes": 621392
+  },
+  "part-pegstr-p06__v2__pegstr-p06-100x60-bin__reference-original.stl": {
+    "sha256": "cec2e042629261589c6b47924fba332545f9b5dabc438bc28aefa7b8f524ffe3",
+    "bytes": 1403222
+  },
+  "part-pegstr-p07__v2__pegstr-p07-60x40-bin__reference-original.stl": {
+    "sha256": "ff62eb28ff4b6769fdf839a4bd24adbb10a50541e86a12a2f8628d8fffe08afa",
+    "bytes": 853218
+  },
+  "part-pegstr-p08__v2__pegstr-p08-flashlight-ring__reference-original.stl": {
+    "sha256": "85768f687724c1df6777540ae8bb8b00a540df60a4ec910e616e312dec4cbd09",
+    "bytes": 508107
+  },
+  "part-pegstr-p09__v2__pegstr-p09-24-round-seats__reference-original.stl": {
+    "sha256": "2224dd8d5163f4ac8e85e77f753d99cbc849eb649d42fbdacd8ebc5bd18d695f",
+    "bytes": 1408117
+  },
+  "part-pegstr-p10__v2__pegstr-p10-low-rectangular-slot__reference-original.stl": {
+    "sha256": "5bb0b152c419958d276d7bf449850514390ee10b5bbf969735b8acae9772ccdc",
+    "bytes": 676740
+  },
+  "part-pegstr-p11__v2__pegstr-p11-caliper-slot__reference-original.stl": {
+    "sha256": "0638219805a99bea0a593852633957e0ded4e893c7f504810b7a11637e583a10",
+    "bytes": 501028
+  },
+  "part-battery-aa-j-chute__v1__left-cheek__fit-pf02c9-hoop5__installed.stl": {
+    "bytes": 3047984,
+    "sha256": "77864197bc8c05adce1dd45d3503d8db8c252bf1dcf3a7ced8b865054b94a7fa"
+  },
+  "part-battery-aa-j-chute__v1__left-cheek__fit-pf02c9-hoop5__print-left-cheek.stl": {
+    "bytes": 3047984,
+    "sha256": "2840d424b7d3e16ca14048df9c44a12ffe0ce84931d503972d7e170359f07228"
+  },
+  "part-battery-aa-j-chute__v1__left-cheek__fit-pf02c9-hoop5__installed.step": {
+    "bytes": 385037,
+    "sha256": "1d5bc05e206e6704b9dfb3d40ce0cfd66e6f3e214539b1373f7337fd57c9390e"
+  },
+  "part-battery-aaa-j-chute__v1__left-cheek__fit-pf02c9-hoop5__installed.stl": {
+    "bytes": 3049484,
+    "sha256": "fe905be33d9b52e44f2d12424ef9f469cb314d617508647e8da5baa15ca66cc1"
+  },
+  "part-battery-aaa-j-chute__v1__left-cheek__fit-pf02c9-hoop5__print-left-cheek.stl": {
+    "bytes": 3049484,
+    "sha256": "53d6fb76936bbecbf29cd0c3029f2afd5eebda48f13d925da45cbb116bed8fd0"
+  },
+  "part-battery-aaa-j-chute__v1__left-cheek__fit-pf02c9-hoop5__installed.step": {
+    "bytes": 411016,
+    "sha256": "fc468f5f85e061b42fd9a249853706c95f6dba1b599669d590c120e8157766dc"
+  },
+  "battery-j-chutes__v1__cad-source-and-review.zip": {
+    "bytes": 5112017,
+    "sha256": "fb52fd061fa5b851f8b2aceacda2eeb2c063dbcf75e47f6f2847ca1b0785921d"
   }
 }

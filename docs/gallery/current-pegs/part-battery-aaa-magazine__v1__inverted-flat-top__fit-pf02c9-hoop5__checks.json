@@ -1,0 +1,138 @@
+{
+  "id": "BATT-AAA-V1",
+  "scope": "CAD checks only. Unsliced and unprinted.",
+  "fit_label": "PF02 #9 / PF07 #5",
+  "release": "battery-magazines-v1-2026-12-04",
+  "release_files": {
+    "part-battery-aaa-magazine__v1__inverted-flat-top__fit-pf02c9-hoop5__installed.stl": {
+      "bytes": 2856584,
+      "sha256": "b8f6831e185ac72fa6ea10011186dc4cc187a157f8c57d135208be1868462147"
+    },
+    "part-battery-aaa-magazine__v1__inverted-flat-top__fit-pf02c9-hoop5__print-inverted-flat-top.stl": {
+      "bytes": 2856584,
+      "sha256": "5acc12b8664a03cff3a4185688be7ab07887bd1009d256b60941f82019a5262d"
+    },
+    "battery-magazines__v1__cad-source-and-review.zip": {
+      "bytes": 4618085,
+      "sha256": "ff5f613265501571aaf5cf550fc384736eb4300d0a800ad631561653b419d02e"
+    }
+  },
+  "mesh_checks": {
+    "installed_stl": {
+      "sha256": "b8f6831e185ac72fa6ea10011186dc4cc187a157f8c57d135208be1868462147",
+      "watertight": true,
+      "winding_consistent": true,
+      "bodies": 1,
+      "triangles": 57130,
+      "volume_mm3": 135221.6,
+      "bounds_mm": [
+        [
+          -24.4,
+          -10.79,
+          -124.055
+        ],
+        [
+          24.4,
+          54.05,
+          5.445
+        ]
+      ]
+    },
+    "print_stl": {
+      "sha256": "5acc12b8664a03cff3a4185688be7ab07887bd1009d256b60941f82019a5262d",
+      "watertight": true,
+      "winding_consistent": true,
+      "bodies": 1,
+      "triangles": 57130,
+      "volume_mm3": 135221.6,
+      "bounds_mm": [
+        [
+          -24.4,
+          -54.05,
+          0.0
+        ],
+        [
+          24.4,
+          10.79,
+          129.5
+        ]
+      ]
+    }
+  },
+  "report": {
+    "width": 48.8,
+    "depth": 53.9,
+    "height": 129.5,
+    "shafts": 3,
+    "cells_per_shaft": 12,
+    "capacity": 36,
+    "shaft_width": 11.4,
+    "shaft_depth": 45.5,
+    "wall": 3.65,
+    "slot_width": 6.15,
+    "peg_columns_x": [
+      -12.7,
+      12.7
+    ],
+    "top_face_z": 5.445,
+    "rear_face_top_above_hole": 4.125,
+    "volume": 135221.6,
+    "bodies": 1,
+    "genus": 5,
+    "triangles": 57130,
+    "bed_contact_area": 609.9,
+    "material_behind_rear_plane_outside_pegs": 0.0,
+    "print_overhang_area_body": 0.0,
+    "print_overhang_area_pegs": 124.71,
+    "rear_face_tilt_in_limit_above_hole": 5.0,
+    "stl_export": {
+      "installed": {
+        "zero_area_triangles": 0,
+        "edges_not_shared_by_two": 0
+      },
+      "print": {
+        "zero_area_triangles": 0,
+        "edges_not_shared_by_two": 0
+      }
+    },
+    "cells": {
+      "max": {
+        "interference_at_rest_mm3": 0.0,
+        "min_gap_at_rest": 0.0,
+        "unlifted_pull_overlap_mm3": 9.711,
+        "lifted_pull_overlap_mm3": 0.0,
+        "second_cell_stop_overlap_mm3": 122.356,
+        "proud_of_underside": 0.5,
+        "ledge_contact_x": 3.712,
+        "ledge_thickness_at_contact": 1.038
+      },
+      "min": {
+        "interference_at_rest_mm3": 0.0,
+        "min_gap_at_rest": 0.0,
+        "unlifted_pull_overlap_mm3": 7.327,
+        "lifted_pull_overlap_mm3": 0.0,
+        "second_cell_stop_overlap_mm3": 84.69,
+        "proud_of_underside": 0.707,
+        "ledge_contact_x": 3.359,
+        "ledge_thickness_at_contact": 0.684
+      }
+    },
+    "prefix": "part-battery-aaa-magazine__v1__inverted-flat-top__fit-pf02c9-hoop5",
+    "print_bounds_mm": [
+      48.8,
+      64.84,
+      129.5
+    ],
+    "print_min_z": 0.0,
+    "assets": {
+      "installed_stl": {
+        "file": "part-battery-aaa-magazine__v1__inverted-flat-top__fit-pf02c9-hoop5__installed.stl",
+        "sha256": "b8f6831e185ac72fa6ea10011186dc4cc187a157f8c57d135208be1868462147"
+      },
+      "print_stl": {
+        "file": "part-battery-aaa-magazine__v1__inverted-flat-top__fit-pf02c9-hoop5__print-inverted-flat-top.stl",
+        "sha256": "5acc12b8664a03cff3a4185688be7ab07887bd1009d256b60941f82019a5262d"
+      }
+    }
+  }
+}

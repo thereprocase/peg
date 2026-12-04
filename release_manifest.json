@@ -3,8 +3,8 @@
   "project": "thereprocase/peg",
   "scope": "All intended tracked release files, excluding this manifest, Git metadata, caches, and review-only G-code. Current conformal files and labeled round and rectangular predecessors are preserved.",
   "hash_algorithm": "SHA-256",
-  "file_count": 3483,
-  "total_size_bytes": 1211364834,
+  "file_count": 3495,
+  "total_size_bytes": 1199531579,
   "files": [
     {
       "path": ".gitattributes",
@@ -33,8 +33,8 @@
     },
     {
       "path": "BENCH_HOLDERS.md",
-      "size_bytes": 6410,
-      "sha256": "a589c66f28cb35ce8f257d95fe5f8cbdbaeca0b2a516f758dbeb12408f6738f2"
+      "size_bytes": 6980,
+      "sha256": "9600af1b36af5d9cd00b74ce72fbcd4ef7831086b88b67a3f48ee7774910ee87"
     },
     {
       "path": "CONFORMAL_STUDY.md",
@@ -78,8 +78,8 @@
     },
     {
       "path": "README.md",
-      "size_bytes": 14579,
-      "sha256": "6f24ac768494dbcf3c601279162f6e7d1f9f38b69b0728784caee26e87e2df4e"
+      "size_bytes": 14609,
+      "sha256": "d872f60095091195507288a69e26fc9f0866d7f09e57885d172b4b7773190563"
     },
     {
       "path": "ROUND_MOTION_STUDY.md",
@@ -3235,6 +3235,41 @@
       "path": "bench/reviews/tee-racks-guide40/HX05C/native-export-check.json",
       "size_bytes": 2074,
       "sha256": "bbb5816e290de30592ba7617350f1823e0cc418baa9062be570b90e5aeb8ea67"
+    },
+    {
+      "path": "bench/source/battery_j_chutes_v1/.gitignore",
+      "size_bytes": 24,
+      "sha256": "fbc4ab9e0796e3b486d779329c1a68b118930c27447c3ff86c35b774f88a2a4f"
+    },
+    {
+      "path": "bench/source/battery_j_chutes_v1/README.md",
+      "size_bytes": 4395,
+      "sha256": "db131fdd6144633ee3791ebce3fb6d39334607cb052260af4fe2fadd3563dcad"
+    },
+    {
+      "path": "bench/source/battery_j_chutes_v1/build_aa.py",
+      "size_bytes": 258,
+      "sha256": "8ce3e09134a995c1f9dc209fc80840a67ab2a6b47433967113ba1f7a7f81e086"
+    },
+    {
+      "path": "bench/source/battery_j_chutes_v1/build_aaa.py",
+      "size_bytes": 262,
+      "sha256": "ac4ddfd838d7606d1b515601daed78c472bf0d3bd4e793c51ed3353f645cd55e"
+    },
+    {
+      "path": "bench/source/battery_j_chutes_v1/holder_common.py",
+      "size_bytes": 48615,
+      "sha256": "fe05164c9082c2b77f31c93490df1f829e62943599cb410eb7bf5e7fc14098ed"
+    },
+    {
+      "path": "bench/source/battery_j_chutes_v1/mesh-checks.json",
+      "size_bytes": 1710,
+      "sha256": "4b7ae77b6aa538bd514f7767f5f0fbf70852e4cb7410f42b051aee9171b602ea"
+    },
+    {
+      "path": "bench/source/battery_j_chutes_v1/report.json",
+      "size_bytes": 10878,
+      "sha256": "528143e0361075f4c8202f2493ca422925f66bac3b819fcf0ca9a8ac7fcc4aaa"
     },
     {
       "path": "bench/source/battery_magazines_v1/README.md",
@@ -7878,8 +7913,8 @@
     },
     {
       "path": "docs/gallery/current-pegs/catalog.json",
-      "size_bytes": 130172,
-      "sha256": "1bd5ae25d2f41db542d93adf89e12eaab4f6e25c6871cf1c83a6459491d1df3b"
+      "size_bytes": 141254,
+      "sha256": "854ebfc2d41b587b1170c5df9eed3a1685b9d350134d4dbfffcf046e5131e554"
     },
     {
       "path": "docs/gallery/current-pegs/current-pegs.css",
@@ -7888,13 +7923,13 @@
     },
     {
       "path": "docs/gallery/current-pegs/current-pegs.js",
-      "size_bytes": 6983,
-      "sha256": "694ed7187db61a26a989aaeb9a98a6f33d94b5e8e414a8d91189e6c59fcda78d"
+      "size_bytes": 7025,
+      "sha256": "da7563c9d58fb771b0e76fac76088f0ba5e0b8e50123bff266c6db235de411db"
     },
     {
       "path": "docs/gallery/current-pegs/index.html",
-      "size_bytes": 5015,
-      "sha256": "7e6b8c5004ce6215c155e343300efa39804ff3ab6abca57d265affe1f16a3dda"
+      "size_bytes": 5067,
+      "sha256": "7e985a488a92ea7dfdccd1f580a5cac545b997b741f94c0289e1b6c313d741d5"
     },
     {
       "path": "docs/gallery/current-pegs/part-barrels__current-mounts-v1__fit-pf02c9-hoop5__checks.json",
@@ -7935,6 +7970,106 @@
       "path": "docs/gallery/current-pegs/part-barrels__current-mounts-v1__fit-pf02c9-hoop5__print.png",
       "size_bytes": 157023,
       "sha256": "a79984b98e115502fbdffef36d1c382085773bdc774e220a9ea9daea7e052a31"
+    },
+    {
+      "path": "docs/gallery/current-pegs/part-battery-aa-j-chute__v1__left-cheek__fit-pf02c9-hoop5__checks.json",
+      "size_bytes": 6588,
+      "sha256": "15550d707052562deb200fc8d6a81f121d4626a2bbf45672c4ee6052e19b73ef"
+    },
+    {
+      "path": "docs/gallery/current-pegs/part-battery-aa-j-chute__v1__left-cheek__fit-pf02c9-hoop5__installed.glb",
+      "size_bytes": 732068,
+      "sha256": "7a612e3a60ec922f2d6fb6cd045dfc164a8e953db77258136b13625c7997cd7a"
+    },
+    {
+      "path": "docs/gallery/current-pegs/part-battery-aa-j-chute__v1__left-cheek__fit-pf02c9-hoop5__installed.png",
+      "size_bytes": 25813,
+      "sha256": "6964aee6f49e4da5665147db29d88f2f16720ce8c05a2841d135a01e211a4bd6"
+    },
+    {
+      "path": "docs/gallery/current-pegs/part-battery-aa-j-chute__v1__left-cheek__fit-pf02c9-hoop5__print.glb",
+      "size_bytes": 732052,
+      "sha256": "431bd156072ba5a563c37ceafea7a0434215a587779a6936881191dd8964572e"
+    },
+    {
+      "path": "docs/gallery/current-pegs/part-battery-aa-j-chute__v1__left-cheek__fit-pf02c9-hoop5__print.png",
+      "size_bytes": 17480,
+      "sha256": "919b8615e02563b85d541370c3d85802b65d0eef92cf1bc9e704c11156da6f5d"
+    },
+    {
+      "path": "docs/gallery/current-pegs/part-battery-aa-magazine__v1__inverted-flat-top__fit-pf02c9-hoop5__checks.json",
+      "size_bytes": 3857,
+      "sha256": "5de184f680322e233cebcdde0b0b2afe64ed8439f7770bfaad05c09d713045dc"
+    },
+    {
+      "path": "docs/gallery/current-pegs/part-battery-aa-magazine__v1__inverted-flat-top__fit-pf02c9-hoop5__installed.glb",
+      "size_bytes": 684192,
+      "sha256": "765b9c8f3e50137f6d618a6ab11fd6a7bd857284be1bff5db8b7b0077878217f"
+    },
+    {
+      "path": "docs/gallery/current-pegs/part-battery-aa-magazine__v1__inverted-flat-top__fit-pf02c9-hoop5__installed.png",
+      "size_bytes": 14255,
+      "sha256": "e3ff8aed09779d57a08cde9643157abb60c16b790f95ac3044966c983114317a"
+    },
+    {
+      "path": "docs/gallery/current-pegs/part-battery-aa-magazine__v1__inverted-flat-top__fit-pf02c9-hoop5__print.glb",
+      "size_bytes": 684172,
+      "sha256": "1fe5c1fcb880b5ca28742db8536e85dda775fcd1038134f6c0de9c2ea18f61e9"
+    },
+    {
+      "path": "docs/gallery/current-pegs/part-battery-aa-magazine__v1__inverted-flat-top__fit-pf02c9-hoop5__print.png",
+      "size_bytes": 18691,
+      "sha256": "cb7b5277c13edb2599e0a0ebe440f57ce34b7d24b7a132eb0c07ada2e6696f6c"
+    },
+    {
+      "path": "docs/gallery/current-pegs/part-battery-aaa-j-chute__v1__left-cheek__fit-pf02c9-hoop5__checks.json",
+      "size_bytes": 6598,
+      "sha256": "e104641217b1d5483c15fc8bee692d098f60785633055c96c626271f69a76990"
+    },
+    {
+      "path": "docs/gallery/current-pegs/part-battery-aaa-j-chute__v1__left-cheek__fit-pf02c9-hoop5__installed.glb",
+      "size_bytes": 732332,
+      "sha256": "c0162ad4b894974c2b9291ca81e97f93e92e75b52836ed80cc78f3c85283b71f"
+    },
+    {
+      "path": "docs/gallery/current-pegs/part-battery-aaa-j-chute__v1__left-cheek__fit-pf02c9-hoop5__installed.png",
+      "size_bytes": 24112,
+      "sha256": "79ee19410c90d5408a40cad3919a29fc610309c140aa7d38efc824a8de03a2c8"
+    },
+    {
+      "path": "docs/gallery/current-pegs/part-battery-aaa-j-chute__v1__left-cheek__fit-pf02c9-hoop5__print.glb",
+      "size_bytes": 732316,
+      "sha256": "18d3cf5b429e196575e39dbc1b9579c862a715d1641e3d3839c6cadc21b94c57"
+    },
+    {
+      "path": "docs/gallery/current-pegs/part-battery-aaa-j-chute__v1__left-cheek__fit-pf02c9-hoop5__print.png",
+      "size_bytes": 18139,
+      "sha256": "2c3d2e34ed7679c43036c7f69c0f7af54b4c664656ad8b3008f60307844314ec"
+    },
+    {
+      "path": "docs/gallery/current-pegs/part-battery-aaa-magazine__v1__inverted-flat-top__fit-pf02c9-hoop5__checks.json",
+      "size_bytes": 3863,
+      "sha256": "b2e580fb23e7946abe1063f4b97f32c3d58751e525ab884f67b3a63571a6a51c"
+    },
+    {
+      "path": "docs/gallery/current-pegs/part-battery-aaa-magazine__v1__inverted-flat-top__fit-pf02c9-hoop5__installed.glb",
+      "size_bytes": 686280,
+      "sha256": "e3abf927e548a27cabc3629153f763e714dd7186c972735a32e2f35690a2df1f"
+    },
+    {
+      "path": "docs/gallery/current-pegs/part-battery-aaa-magazine__v1__inverted-flat-top__fit-pf02c9-hoop5__installed.png",
+      "size_bytes": 16949,
+      "sha256": "5ad0a09155a0abe82b5f62f3220fc1a6884ad93852564491cb66d44e7c808c64"
+    },
+    {
+      "path": "docs/gallery/current-pegs/part-battery-aaa-magazine__v1__inverted-flat-top__fit-pf02c9-hoop5__print.glb",
+      "size_bytes": 686260,
+      "sha256": "e730f2d7aacd7d032bc0123cedaa3c6b7b3b4ab80d3a52885276a39db13c3880"
+    },
+    {
+      "path": "docs/gallery/current-pegs/part-battery-aaa-magazine__v1__inverted-flat-top__fit-pf02c9-hoop5__print.png",
+      "size_bytes": 21366,
+      "sha256": "9c11e7b81111375c080a968ae7cb02c09e97ea4ff0cdb5e546dea056644f4aba"
     },
     {
       "path": "docs/gallery/current-pegs/part-braid__current-mounts-v1__fit-pf02c9-hoop5__checks.json",
@@ -9902,11 +10037,6 @@
       "sha256": "927ea9db266e73386c067a61d829438b125d2faa4fa22a4c0158d062f1103c03"
     },
     {
-      "path": "docs/gallery/downloads/named/part-arrays-p01-12__v-src288b2b3fbe__pegstr-array-p01-12-small-square-seats__reference-original.stl",
-      "size_bytes": 888988,
-      "sha256": "8aa2ba2fe3eef83af3ab757dc03ba66c44a38f1da019a0e8deb58578bea0ff93"
-    },
-    {
       "path": "docs/gallery/downloads/named/part-arrays-p01-12__v-src288b2b3fbe__pegstr-array-p01-12-small-square-seats__reference-print-overhangs.stl",
       "size_bytes": 68284,
       "sha256": "5da6194fadaf2f4792f5f288f9dd0d81f9a83ae51efca8d62c535a17f0748cfd"
@@ -9975,11 +10105,6 @@
       "path": "docs/gallery/downloads/named/part-arrays-p01-24__v-src276a5c7516__pegstr-array-p01-24-small-square-seats__reference-checks.json",
       "size_bytes": 1730,
       "sha256": "5ff7dc262520f2c914582b82b77bb4e628f010fdfcc07b408fa08270d4224870"
-    },
-    {
-      "path": "docs/gallery/downloads/named/part-arrays-p01-24__v-src276a5c7516__pegstr-array-p01-24-small-square-seats__reference-original.stl",
-      "size_bytes": 888988,
-      "sha256": "8aa2ba2fe3eef83af3ab757dc03ba66c44a38f1da019a0e8deb58578bea0ff93"
     },
     {
       "path": "docs/gallery/downloads/named/part-arrays-p01-24__v-src276a5c7516__pegstr-array-p01-24-small-square-seats__reference-print-overhangs.stl",
@@ -10052,11 +10177,6 @@
       "sha256": "a957f45a0493ebc19440d824e6ab6ea23cd5e6437f2ed8fbc09403e7df5a0710"
     },
     {
-      "path": "docs/gallery/downloads/named/part-arrays-p01-32__v-src4ed3a74a57__pegstr-array-p01-32-small-square-seats__reference-original.stl",
-      "size_bytes": 888988,
-      "sha256": "8aa2ba2fe3eef83af3ab757dc03ba66c44a38f1da019a0e8deb58578bea0ff93"
-    },
-    {
       "path": "docs/gallery/downloads/named/part-arrays-p01-32__v-src4ed3a74a57__pegstr-array-p01-32-small-square-seats__reference-print-overhangs.stl",
       "size_bytes": 99134,
       "sha256": "eb21af522fc302f90a922fec5ae94cb112763b1b5eab44e21ad269e46585b32c"
@@ -10125,11 +10245,6 @@
       "path": "docs/gallery/downloads/named/part-arrays-p01-48__v-srcc87b0346c1__pegstr-array-p01-48-small-square-seats__reference-checks.json",
       "size_bytes": 1733,
       "sha256": "fa95bd60c30d086c4ab9bb93da0d1bd90e237cf2d549bff8d9b4005b4728968f"
-    },
-    {
-      "path": "docs/gallery/downloads/named/part-arrays-p01-48__v-srcc87b0346c1__pegstr-array-p01-48-small-square-seats__reference-original.stl",
-      "size_bytes": 888988,
-      "sha256": "8aa2ba2fe3eef83af3ab757dc03ba66c44a38f1da019a0e8deb58578bea0ff93"
     },
     {
       "path": "docs/gallery/downloads/named/part-arrays-p01-48__v-srcc87b0346c1__pegstr-array-p01-48-small-square-seats__reference-print-overhangs.stl",
@@ -10202,11 +10317,6 @@
       "sha256": "701afeca5e14fb7c9bcf67c01ce437d44061f0a38a3bf9d1692c12da91909e1c"
     },
     {
-      "path": "docs/gallery/downloads/named/part-arrays-p09-16__v-src1cc7daf292__pegstr-array-p09-16-round-seats__reference-original.stl",
-      "size_bytes": 1408117,
-      "sha256": "2224dd8d5163f4ac8e85e77f753d99cbc849eb649d42fbdacd8ebc5bd18d695f"
-    },
-    {
       "path": "docs/gallery/downloads/named/part-arrays-p09-16__v-src1cc7daf292__pegstr-array-p09-16-round-seats__reference-print-overhangs.stl",
       "size_bytes": 69984,
       "sha256": "8bed65ee7ded04d86a9ab090404b8e18fbf0aca9a644e17c9b0ee7ef08017ae9"
@@ -10275,11 +10385,6 @@
       "path": "docs/gallery/downloads/named/part-arrays-p09-36__v-src8230a821c0__pegstr-array-p09-36-round-seats__reference-checks.json",
       "size_bytes": 1747,
       "sha256": "1b6ee48ba4b32bee8b4757f9d92c1e1fa4b5af06be1de39871712bc179a0944e"
-    },
-    {
-      "path": "docs/gallery/downloads/named/part-arrays-p09-36__v-src8230a821c0__pegstr-array-p09-36-round-seats__reference-original.stl",
-      "size_bytes": 1408117,
-      "sha256": "2224dd8d5163f4ac8e85e77f753d99cbc849eb649d42fbdacd8ebc5bd18d695f"
     },
     {
       "path": "docs/gallery/downloads/named/part-arrays-p09-36__v-src8230a821c0__pegstr-array-p09-36-round-seats__reference-print-overhangs.stl",
@@ -10352,11 +10457,6 @@
       "sha256": "7337585a7189b166b5bfc2ea782529001dbcfdc848dc3ee939f31f57d6c6f5be"
     },
     {
-      "path": "docs/gallery/downloads/named/part-arrays-p09-48__v-src0e00429f35__pegstr-array-p09-48-round-seats__reference-original.stl",
-      "size_bytes": 1408117,
-      "sha256": "2224dd8d5163f4ac8e85e77f753d99cbc849eb649d42fbdacd8ebc5bd18d695f"
-    },
-    {
       "path": "docs/gallery/downloads/named/part-arrays-p09-48__v-src0e00429f35__pegstr-array-p09-48-round-seats__reference-print-overhangs.stl",
       "size_bytes": 136334,
       "sha256": "aaf53cc0012b35b9a8c7bd250fec769c8b47b4a0d7511f8c81d57d22f13adc17"
@@ -10425,11 +10525,6 @@
       "path": "docs/gallery/downloads/named/part-arrays-p09-72__v-src888ff9ece6__pegstr-array-p09-72-round-seats__reference-checks.json",
       "size_bytes": 1747,
       "sha256": "32bd123185bb4cf977be2e7ba4cbb97c05d5fb33ce714d4a0aa70cf2b1bdad0d"
-    },
-    {
-      "path": "docs/gallery/downloads/named/part-arrays-p09-72__v-src888ff9ece6__pegstr-array-p09-72-round-seats__reference-original.stl",
-      "size_bytes": 1408117,
-      "sha256": "2224dd8d5163f4ac8e85e77f753d99cbc849eb649d42fbdacd8ebc5bd18d695f"
     },
     {
       "path": "docs/gallery/downloads/named/part-arrays-p09-72__v-src888ff9ece6__pegstr-array-p09-72-round-seats__reference-print-overhangs.stl",
@@ -10532,11 +10627,6 @@
       "sha256": "02dd985f6e0aa02cd4b61925d2695a9516ac6da4e4a286e7113a3fba919e96f0"
     },
     {
-      "path": "docs/gallery/downloads/named/part-pegstr-p01__v2__pegstr-p01-16-small-square-seats__reference-original.stl",
-      "size_bytes": 888988,
-      "sha256": "8aa2ba2fe3eef83af3ab757dc03ba66c44a38f1da019a0e8deb58578bea0ff93"
-    },
-    {
       "path": "docs/gallery/downloads/named/part-pegstr-p01__v2__pegstr-p01-16-small-square-seats__reference-spec.json",
       "size_bytes": 3783,
       "sha256": "78ce1f729bf78e8095b5e2619cbf1a722ef97abbc7060db7166a625b22617c0e"
@@ -10585,11 +10675,6 @@
       "path": "docs/gallery/downloads/named/part-pegstr-p02__v2__pegstr-p02-four-square-seats__reference-mesh-cleanup.json",
       "size_bytes": 126,
       "sha256": "d625f39799704c58eed4c0e2fa78726a8f5828c78c40c144dc809a56f4cb046a"
-    },
-    {
-      "path": "docs/gallery/downloads/named/part-pegstr-p02__v2__pegstr-p02-four-square-seats__reference-original.stl",
-      "size_bytes": 529876,
-      "sha256": "1fae186022975fad0e0156291f742b50bfe6bbde905a8b507b89aa9a2da42c7f"
     },
     {
       "path": "docs/gallery/downloads/named/part-pegstr-p02__v2__pegstr-p02-four-square-seats__reference-spec.json",
@@ -10642,11 +10727,6 @@
       "sha256": "0bfb7ffd7b60d6caef13d4599230be881394bf8e7bd8aa1fae1d7ea8e78e930b"
     },
     {
-      "path": "docs/gallery/downloads/named/part-pegstr-p03__v2__pegstr-p03-twin-rectangular-seats__reference-original.stl",
-      "size_bytes": 694131,
-      "sha256": "4f9c883771d2d2062de9a344be345587cf93e07c5e3a95d39da6a0c21df95345"
-    },
-    {
       "path": "docs/gallery/downloads/named/part-pegstr-p03__v2__pegstr-p03-twin-rectangular-seats__reference-spec.json",
       "size_bytes": 3777,
       "sha256": "4ee95229f09aaefb9c8bf589afcc39c8b91e614572213cf9388ae05e6d2165cf"
@@ -10695,11 +10775,6 @@
       "path": "docs/gallery/downloads/named/part-pegstr-p04__v2__pegstr-p04-windscreen-tool-cradle__reference-mesh-cleanup.json",
       "size_bytes": 126,
       "sha256": "8e901f80eb1a7579dd3460d32212895c68ec6a7d79371bdceb3bfe9a93f80960"
-    },
-    {
-      "path": "docs/gallery/downloads/named/part-pegstr-p04__v2__pegstr-p04-windscreen-tool-cradle__reference-original.stl",
-      "size_bytes": 539806,
-      "sha256": "ddd16b84275290fca36a642d13b1e02c0eb750c1959c1e6023c7962d3060ed5a"
     },
     {
       "path": "docs/gallery/downloads/named/part-pegstr-p04__v2__pegstr-p04-windscreen-tool-cradle__reference-spec.json",
@@ -10752,11 +10827,6 @@
       "sha256": "b374e705f9566351287e79bc2c5ff2dcf4598cc2ec4215f9bcbef73e68f92425"
     },
     {
-      "path": "docs/gallery/downloads/named/part-pegstr-p05__v2__pegstr-p05-mt2-holder__reference-original.stl",
-      "size_bytes": 621392,
-      "sha256": "272eb70c86bc994cdd65a745cbab449a62048d8688202cb2f60b18cdbc85cf52"
-    },
-    {
       "path": "docs/gallery/downloads/named/part-pegstr-p05__v2__pegstr-p05-mt2-holder__reference-spec.json",
       "size_bytes": 3785,
       "sha256": "3dce782bea05c02a3de2d287f708a320b1dc8bf3a5804bea812370af9c20285d"
@@ -10805,11 +10875,6 @@
       "path": "docs/gallery/downloads/named/part-pegstr-p06__v2__pegstr-p06-100x60-bin__reference-mesh-cleanup.json",
       "size_bytes": 127,
       "sha256": "16cbee383f442f4eb01a6d859254386e9290c327ea8acd3423eadfc5a04fe1bd"
-    },
-    {
-      "path": "docs/gallery/downloads/named/part-pegstr-p06__v2__pegstr-p06-100x60-bin__reference-original.stl",
-      "size_bytes": 1403222,
-      "sha256": "cec2e042629261589c6b47924fba332545f9b5dabc438bc28aefa7b8f524ffe3"
     },
     {
       "path": "docs/gallery/downloads/named/part-pegstr-p06__v2__pegstr-p06-100x60-bin__reference-spec.json",
@@ -10862,11 +10927,6 @@
       "sha256": "661209b44a956539bf655399d1ef20418cb993ab945320fbcfe2e419577760e1"
     },
     {
-      "path": "docs/gallery/downloads/named/part-pegstr-p07__v2__pegstr-p07-60x40-bin__reference-original.stl",
-      "size_bytes": 853218,
-      "sha256": "ff62eb28ff4b6769fdf839a4bd24adbb10a50541e86a12a2f8628d8fffe08afa"
-    },
-    {
       "path": "docs/gallery/downloads/named/part-pegstr-p07__v2__pegstr-p07-60x40-bin__reference-spec.json",
       "size_bytes": 3744,
       "sha256": "3c5061bea9fc66d4d0414cd92bbbab9d297c98adf113225e341cd05cea786aea"
@@ -10915,11 +10975,6 @@
       "path": "docs/gallery/downloads/named/part-pegstr-p08__v2__pegstr-p08-flashlight-ring__reference-mesh-cleanup.json",
       "size_bytes": 126,
       "sha256": "741e129440ee1aa9b21a8b121577124ab0db16c2f27631b61429df4e18e609b1"
-    },
-    {
-      "path": "docs/gallery/downloads/named/part-pegstr-p08__v2__pegstr-p08-flashlight-ring__reference-original.stl",
-      "size_bytes": 508107,
-      "sha256": "85768f687724c1df6777540ae8bb8b00a540df60a4ec910e616e312dec4cbd09"
     },
     {
       "path": "docs/gallery/downloads/named/part-pegstr-p08__v2__pegstr-p08-flashlight-ring__reference-spec.json",
@@ -10972,11 +11027,6 @@
       "sha256": "591a9175d8de9d08c3b1b6134f106ffad23784ff725019438eb11ace19ab41bb"
     },
     {
-      "path": "docs/gallery/downloads/named/part-pegstr-p09__v2__pegstr-p09-24-round-seats__reference-original.stl",
-      "size_bytes": 1408117,
-      "sha256": "2224dd8d5163f4ac8e85e77f753d99cbc849eb649d42fbdacd8ebc5bd18d695f"
-    },
-    {
       "path": "docs/gallery/downloads/named/part-pegstr-p09__v2__pegstr-p09-24-round-seats__reference-spec.json",
       "size_bytes": 3780,
       "sha256": "3c6a7795c07e330f13b871a3f800bfceb770a5523de988c984638fb6d912ac9e"
@@ -11027,11 +11077,6 @@
       "sha256": "b23a58b6914ba1603dd3c8fcedf1bc5d6b1039ed2a8f2246bfd5ab5978ea100f"
     },
     {
-      "path": "docs/gallery/downloads/named/part-pegstr-p10__v2__pegstr-p10-low-rectangular-slot__reference-original.stl",
-      "size_bytes": 676740,
-      "sha256": "5bb0b152c419958d276d7bf449850514390ee10b5bbf969735b8acae9772ccdc"
-    },
-    {
       "path": "docs/gallery/downloads/named/part-pegstr-p10__v2__pegstr-p10-low-rectangular-slot__reference-spec.json",
       "size_bytes": 3823,
       "sha256": "7e67979b51721df3980806629d0d2086dd3cf56d6959ab0af70e6da4a931006d"
@@ -11080,11 +11125,6 @@
       "path": "docs/gallery/downloads/named/part-pegstr-p11__v2__pegstr-p11-caliper-slot__reference-mesh-cleanup.json",
       "size_bytes": 126,
       "sha256": "b1af52e5b7d087b5b2bcbe66b996b9398fdd8a829c4bc8b461b9bf9f47c7a8a2"
-    },
-    {
-      "path": "docs/gallery/downloads/named/part-pegstr-p11__v2__pegstr-p11-caliper-slot__reference-original.stl",
-      "size_bytes": 501028,
-      "sha256": "0638219805a99bea0a593852633957e0ded4e893c7f504810b7a11637e583a10"
     },
     {
       "path": "docs/gallery/downloads/named/part-pegstr-p11__v2__pegstr-p11-caliper-slot__reference-spec.json",
@@ -13743,8 +13783,8 @@
     },
     {
       "path": "docs/gallery/release-downloads.js",
-      "size_bytes": 159590,
-      "sha256": "267deb56edcebb1087358a85a6665633bb7550990223736d9e9449fd357152c4"
+      "size_bytes": 167943,
+      "sha256": "d76319de6ea4f0a93eb1f5d8b74b238096db504ca66ac7c36a664500363496e0"
     },
     {
       "path": "docs/gallery/research.html",
@@ -16448,8 +16488,8 @@
     },
     {
       "path": "docs/index.html",
-      "size_bytes": 10894,
-      "sha256": "f34ec5b5a24f1124a0943d47fc5da7e64c247890d3bf308059cbb59127cc9059"
+      "size_bytes": 10822,
+      "sha256": "921666f964a6a7e58f34f355901f7f26176358c41fa121d90a115cc2dea18206"
     },
     {
       "path": "docs/pegs/bearing-locator.glb",
@@ -16577,6 +16617,11 @@
       "sha256": "6bc8e230e0ab06a73f51dd4bbf7ad72095fe2fe269e1f049f9182b346240011f"
     },
     {
+      "path": "publication/add_batteries_to_collection.py",
+      "size_bytes": 15701,
+      "sha256": "58eead2b7dbebfbeac94c5223b5e10048427924faa11f67075b57f791316800f"
+    },
+    {
       "path": "publication/add_cascade_to_collection.py",
       "size_bytes": 2781,
       "sha256": "857447ad257983439cb208ba94cd668799f46ada4f4ba9924009c3cdaa0d0d01"
@@ -16587,9 +16632,14 @@
       "sha256": "bb2c18d15512602d4f5a83153baa85ce9631957a162451fe2ba80c4d4d9a6d5a"
     },
     {
+      "path": "publication/battery-j-chutes-v1.md",
+      "size_bytes": 1713,
+      "sha256": "0bcc6bf092a62d2a18ca7d3cfd5cf48e772d38c9b5eb79843ed568a9c18b7cfd"
+    },
+    {
       "path": "publication/battery-magazines-v1.md",
-      "size_bytes": 1966,
-      "sha256": "c67b71e395901ca9da772971f61e9b2d89f9c2318cf9201f375474d5b3593ad9"
+      "size_bytes": 2238,
+      "sha256": "9d883a2fbc1fcd7bec320d578de086153f31d7b5d0e9cb028824c3872b444e1f"
     },
     {
       "path": "publication/bespoke-tools-v1-additions.json",
@@ -16663,8 +16713,8 @@
     },
     {
       "path": "publication/current-pegs-v1-additions.json",
-      "size_bytes": 96416,
-      "sha256": "eeef38e5ecb0fdeb608dc78a77b426b6a2f1d3cd99e6390386358de423c0ced3"
+      "size_bytes": 100190,
+      "sha256": "f4d2a34f8f7c918c4413dacb6c543e3e5798975d4e6cff871d1f8d404adca426"
     },
     {
       "path": "publication/cutover-verification.json",
@@ -16747,6 +16797,11 @@
       "sha256": "d71c7a31db558effd5ec76525cc7f0dbeb42f7643d42da4181d6ddfa8ac1cbfc"
     },
     {
+      "path": "publication/move_named_reference_stls.py",
+      "size_bytes": 3552,
+      "sha256": "71fb05f60896faeb99aef27085c83fd20ff4f1c7bb9f20a40bb86d2c9a49bf20"
+    },
+    {
       "path": "publication/ms01-retaining-combs-additions.json",
       "size_bytes": 2942,
       "sha256": "63ef72368661dfe043e12bf0eced4b1eb1eb3fdf444be6f3feac276f7e244924"
@@ -16780,6 +16835,11 @@
       "path": "publication/ms01-v3-recoverable.md",
       "size_bytes": 1637,
       "sha256": "7e69fa6c88f70c341afbaa9946de9a7ed0c26ed88a0b2a3ccfc121fe89b38a93"
+    },
+    {
+      "path": "publication/package_battery_j_chutes.py",
+      "size_bytes": 7599,
+      "sha256": "777cb5a0970ca1f0f39611e86e79e24a7ac8c297dccb5abc316fa1a99f968686"
     },
     {
       "path": "publication/package_battery_magazines.py",
@@ -16833,13 +16893,13 @@
     },
     {
       "path": "publication/release-assets.json",
-      "size_bytes": 116484,
-      "sha256": "60e7d79bcd29c6f1d05f09a3ea20ff3d940351484f8e2c024027e499d7663076"
+      "size_bytes": 121535,
+      "sha256": "2381e1fc1942a1bf95c0e10c231b15c991251fb3d5264c4565878bc1a04ad13e"
     },
     {
       "path": "publication/release-downloads.json",
-      "size_bytes": 161849,
-      "sha256": "c094fd8c0a6b18eb6a9273d1de79ec284067ac3ecd2acbdeef946e6c4ddbf6c0"
+      "size_bytes": 170326,
+      "sha256": "d08c12bfeb158f60fbd582626f35c6d8ebaf24e0b64592b37662f5d1b3be242d"
     },
     {
       "path": "publication/render_final_racks.cjs",
@@ -17128,8 +17188,8 @@
     },
     {
       "path": "tools/check_current_pegs.py",
-      "size_bytes": 3516,
-      "sha256": "633366ebcb5f4adbd83da533a8a70f84b10fc5de42b193b19ce088fec398230a"
+      "size_bytes": 3585,
+      "sha256": "c631f8d751bc7e98f5cf358132d4f1d403bc98a48d4d37074112c38ace53ae2b"
     },
     {
       "path": "tools/check_final_racks.py",

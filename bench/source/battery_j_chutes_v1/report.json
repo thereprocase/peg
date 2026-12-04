@@ -1,0 +1,362 @@
+{
+  "version": "battery-j-chutes-v1",
+  "units": "mm",
+  "frame": "Installed pose: X along the board, Y out of the board (rear face Y = 0.15), Z up (upper hole axis Z = 0.12). Print pose: left cheek on Z = 0.",
+  "scope": "CAD checks only. Unsliced and unprinted.",
+  "peg_inputs": {
+    "peg-upper-hook__v1__pf02c9-hoop5__nub120.brep": {
+      "sha256": "018e7842d567b81ac82a29b5c14defbbd6e94fa611c193fcaae571ee00299b9f",
+      "bytes": 48265
+    },
+    "peg-lower-hoop-cheek__v1__pf02c9-hoop5__nub120.brep": {
+      "sha256": "771ba3ed20e2ac236c6581b85ecf2177b511d091fc4384c1f37087cc4a2f759d",
+      "bytes": 104612
+    }
+  },
+  "parts": {
+    "aa": {
+      "prefix": "part-battery-aa-j-chute__v1__left-cheek__fit-pf02c9-hoop5",
+      "cell": "AA (LR6)",
+      "capacity": 10,
+      "width": 74.2,
+      "depth": 52.06,
+      "height": 152.16,
+      "print_bounds_mm": [
+        152.16,
+        52.06,
+        74.2
+      ],
+      "triangles": 60958,
+      "volume": 186919.6,
+      "assets": {
+        "installed_stl": {
+          "file": "part-battery-aa-j-chute__v1__left-cheek__fit-pf02c9-hoop5__installed.stl",
+          "sha256": "77864197bc8c05adce1dd45d3503d8db8c252bf1dcf3a7ced8b865054b94a7fa"
+        },
+        "print_stl": {
+          "file": "part-battery-aa-j-chute__v1__left-cheek__fit-pf02c9-hoop5__print-left-cheek.stl",
+          "sha256": "2840d424b7d3e16ca14048df9c44a12ffe0ce84931d503972d7e170359f07228"
+        },
+        "installed_step": {
+          "file": "part-battery-aa-j-chute__v1__left-cheek__fit-pf02c9-hoop5__installed.step",
+          "sha256": "1d5bc05e206e6704b9dfb3d40ce0cfd66e6f3e214539b1373f7337fd57c9390e"
+        }
+      },
+      "generator_checks": {
+        "bearing_walls_min_mm": 2.8,
+        "body_bbox": {
+          "dx": 74.19999999999999,
+          "dy": 41.11823074834454,
+          "dz": 151.70960231049378,
+          "xmax": 37.099999999999994,
+          "xmin": -37.099999999999994,
+          "ymax": 41.268230748344536,
+          "ymin": 0.14999999999999858,
+          "zmax": 5.0000000000000036,
+          "zmin": -146.70960231049378
+        },
+        "body_behind_rear_mm3": 0.0,
+        "body_volume_mm3": 186251.3515488388,
+        "body_z_max_mm": 5.0000000000000036,
+        "bot_arm_min_clearance_to_body_mm": 2.155770152239528,
+        "bot_arm_shell_overlap_mm3": 0.0,
+        "bot_throat_mm": 11.499999999999991,
+        "cheek_spans_x": [
+          [
+            -37.1,
+            -25.75,
+            11.35
+          ],
+          [
+            25.75,
+            37.1,
+            11.35
+          ]
+        ],
+        "diameter_clearance_on_max_mm": 0.5999999999999996,
+        "final_volume_mm3": 186918.3233874589,
+        "floor_spans_pocket": [
+          [
+            -146.71,
+            -143.51,
+            3.2
+          ]
+        ],
+        "is_valid": true,
+        "length_clearance_on_max_mm": 1.0,
+        "max_cell_bot_deflection_mm": 3.000000000000009,
+        "max_cell_min_surface_gap_mm": 0.29999999999996496,
+        "max_cell_overlap_mm3": 0.0,
+        "max_cell_top_deflection_mm": 2.8000000000000007,
+        "measured_axial_clearance_mm": 0.9999999999999929,
+        "min_cell_bot_deflection_mm": 2.000000000000009,
+        "min_cell_top_deflection_mm": 1.8000000000000007,
+        "overall_bbox": {
+          "dx": 74.19999999999999,
+          "dy": 52.05823074834454,
+          "dz": 152.15460231049377,
+          "xmax": 37.099999999999994,
+          "xmin": -37.099999999999994,
+          "ymax": 41.268230748344536,
+          "ymin": -10.790000000000003,
+          "zmax": 5.445,
+          "zmin": -146.70960231049378
+        },
+        "peg_board_side_sym_diff_mm3": 0.0,
+        "peg_max_grid_error_mm": 0.0,
+        "peg_nub_overlaps": [
+          {
+            "kind": "upper-hook",
+            "overlap_mm3": 70.93464884393471,
+            "x": -25.4,
+            "z": 0.12
+          },
+          {
+            "kind": "lower-hoop-cheek",
+            "overlap_mm3": 91.20734623754967,
+            "x": -25.4,
+            "z": -126.88
+          },
+          {
+            "kind": "upper-hook",
+            "overlap_mm3": 70.93464884393471,
+            "x": 25.4,
+            "z": 0.12
+          },
+          {
+            "kind": "lower-hoop-cheek",
+            "overlap_mm3": 91.20734623754967,
+            "x": 25.4,
+            "z": -126.88
+          }
+        ],
+        "pocket_cell_radial_gap_mm": 0.29999999999996496,
+        "rear_plane_area_mm2": 11147.686675899851,
+        "rear_plane_face_count": 1,
+        "rear_plane_y_mm": 0.14999999999999858,
+        "smallest_measured_wall_mm": 2.0,
+        "solids": 1,
+        "step_roundtrip_solids": 1,
+        "step_roundtrip_valid": true,
+        "step_roundtrip_vol_diff_mm3": 0.016013791842851788,
+        "stl_components": 1,
+        "stl_facets": 60958,
+        "stl_has_non_manifolds": false,
+        "stl_has_self_intersections": false,
+        "stl_is_solid": true,
+        "stl_points": 30459,
+        "stl_volume_mm3": 186904.5,
+        "top_arm_min_clearance_to_body_mm": 2.1999999999999993,
+        "top_arm_shell_overlap_mm3": 0.0,
+        "top_lip_above_hook_axis_mm": 4.8800000000000034,
+        "top_throat_mm": 11.7,
+        "wall_spans_z_m40": [
+          [
+            0.15,
+            5.55,
+            5.4
+          ],
+          [
+            20.65,
+            23.45,
+            2.8
+          ],
+          [
+            25.65,
+            27.65,
+            2.0
+          ]
+        ],
+        "wall_spans_z_m95": [
+          [
+            0.15,
+            5.55,
+            5.4
+          ],
+          [
+            20.65,
+            23.45,
+            2.8
+          ],
+          [
+            25.65,
+            27.65,
+            2.0
+          ]
+        ]
+      }
+    },
+    "aaa": {
+      "prefix": "part-battery-aaa-j-chute__v1__left-cheek__fit-pf02c9-hoop5",
+      "cell": "AAA (LR03)",
+      "capacity": 14,
+      "width": 74.2,
+      "depth": 45.96,
+      "height": 155.22,
+      "print_bounds_mm": [
+        155.22,
+        45.96,
+        74.2
+      ],
+      "triangles": 60988,
+      "volume": 181526.7,
+      "assets": {
+        "installed_stl": {
+          "file": "part-battery-aaa-j-chute__v1__left-cheek__fit-pf02c9-hoop5__installed.stl",
+          "sha256": "fe905be33d9b52e44f2d12424ef9f469cb314d617508647e8da5baa15ca66cc1"
+        },
+        "print_stl": {
+          "file": "part-battery-aaa-j-chute__v1__left-cheek__fit-pf02c9-hoop5__print-left-cheek.stl",
+          "sha256": "53d6fb76936bbecbf29cd0c3029f2afd5eebda48f13d925da45cbb116bed8fd0"
+        },
+        "installed_step": {
+          "file": "part-battery-aaa-j-chute__v1__left-cheek__fit-pf02c9-hoop5__installed.step",
+          "sha256": "fc468f5f85e061b42fd9a249853706c95f6dba1b599669d590c120e8157766dc"
+        }
+      },
+      "generator_checks": {
+        "bearing_walls_min_mm": 2.8,
+        "body_bbox": {
+          "dx": 74.19999999999999,
+          "dy": 35.02246366446073,
+          "dz": 154.77777237121958,
+          "xmax": 37.099999999999994,
+          "xmin": -37.099999999999994,
+          "ymax": 35.17246366446073,
+          "ymin": 0.14999999999999858,
+          "zmax": 5.000000000000007,
+          "zmin": -149.77777237121958
+        },
+        "body_behind_rear_mm3": 0.0,
+        "body_volume_mm3": 180859.1881179834,
+        "body_z_max_mm": 5.000000000000007,
+        "bot_arm_min_clearance_to_body_mm": 1.8040952730154,
+        "bot_arm_shell_overlap_mm3": 0.0,
+        "bot_throat_mm": 8.000000000000002,
+        "cheek_spans_x": [
+          [
+            -37.1,
+            -22.75,
+            14.35
+          ],
+          [
+            22.75,
+            37.1,
+            14.35
+          ]
+        ],
+        "diameter_clearance_on_max_mm": 0.5999999999999996,
+        "final_volume_mm3": 181526.15995632735,
+        "floor_spans_pocket": [
+          [
+            -149.778,
+            -146.578,
+            3.2
+          ]
+        ],
+        "is_valid": true,
+        "length_clearance_on_max_mm": 1.0,
+        "max_cell_bot_deflection_mm": 2.4999999999999982,
+        "max_cell_min_surface_gap_mm": 0.2999999999992523,
+        "max_cell_overlap_mm3": 0.0,
+        "max_cell_top_deflection_mm": 2.4000000000000004,
+        "measured_axial_clearance_mm": 0.9999999999999787,
+        "min_cell_bot_deflection_mm": 1.4999999999999982,
+        "min_cell_top_deflection_mm": 1.4000000000000004,
+        "overall_bbox": {
+          "dx": 74.19999999999999,
+          "dy": 45.96246366446073,
+          "dz": 155.22277237121958,
+          "xmax": 37.099999999999994,
+          "xmin": -37.099999999999994,
+          "ymax": 35.17246366446073,
+          "ymin": -10.790000000000003,
+          "zmax": 5.445,
+          "zmin": -149.77777237121958
+        },
+        "peg_board_side_sym_diff_mm3": 0.0,
+        "peg_max_grid_error_mm": 0.0,
+        "peg_nub_overlaps": [
+          {
+            "kind": "upper-hook",
+            "overlap_mm3": 70.93464884393471,
+            "x": -25.4,
+            "z": 0.12
+          },
+          {
+            "kind": "lower-hoop-cheek",
+            "overlap_mm3": 91.20734623754967,
+            "x": -25.4,
+            "z": -126.88
+          },
+          {
+            "kind": "upper-hook",
+            "overlap_mm3": 70.93464884393471,
+            "x": 25.4,
+            "z": 0.12
+          },
+          {
+            "kind": "lower-hoop-cheek",
+            "overlap_mm3": 91.20734623754967,
+            "x": 25.4,
+            "z": -126.88
+          }
+        ],
+        "pocket_cell_radial_gap_mm": 0.2999999999992523,
+        "rear_plane_area_mm2": 11375.344894405705,
+        "rear_plane_face_count": 1,
+        "rear_plane_y_mm": 0.14999999999999858,
+        "smallest_measured_wall_mm": 2.0,
+        "solids": 1,
+        "step_roundtrip_solids": 1,
+        "step_roundtrip_valid": true,
+        "step_roundtrip_vol_diff_mm3": 0.01611693948507309,
+        "stl_components": 1,
+        "stl_facets": 60988,
+        "stl_has_non_manifolds": false,
+        "stl_has_self_intersections": false,
+        "stl_is_solid": true,
+        "stl_points": 30466,
+        "stl_volume_mm3": 181510.328125,
+        "top_arm_min_clearance_to_body_mm": 2.1999999999999993,
+        "top_arm_shell_overlap_mm3": 0.0,
+        "top_lip_above_hook_axis_mm": 4.880000000000007,
+        "top_throat_mm": 8.1,
+        "wall_spans_z_m40": [
+          [
+            0.15,
+            5.55,
+            5.4
+          ],
+          [
+            16.65,
+            19.45,
+            2.8
+          ],
+          [
+            21.65,
+            23.65,
+            2.0
+          ]
+        ],
+        "wall_spans_z_m95": [
+          [
+            0.15,
+            5.55,
+            5.4
+          ],
+          [
+            16.65,
+            19.45,
+            2.8
+          ],
+          [
+            21.65,
+            23.65,
+            2.0
+          ]
+        ]
+      }
+    }
+  }
+}
