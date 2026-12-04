@@ -2638,5 +2638,25 @@
   "HX05B_matched_v1_historical_hero.jpg": {
     "bytes": 20958,
     "sha256": "b13e1eef4a1ee518f81efee426110cbc8f142df7b69fe040fd69223707633ce6"
+  },
+  "part-battery-aa-magazine__v1__inverted-flat-top__fit-pf02c9-hoop5__installed.stl": {
+    "bytes": 2847784,
+    "sha256": "e740512c7ede61118e469ae95917cc0e7ccd781c27af3d19155f578d5b3d6e01"
+  },
+  "part-battery-aa-magazine__v1__inverted-flat-top__fit-pf02c9-hoop5__print-inverted-flat-top.stl": {
+    "bytes": 2847784,
+    "sha256": "f60d5599174a82922d6348d781cacd1853a8e0d1032716461e457f38eab17c9c"
+  },
+  "part-battery-aaa-magazine__v1__inverted-flat-top__fit-pf02c9-hoop5__installed.stl": {
+    "bytes": 2856584,
+    "sha256": "b8f6831e185ac72fa6ea10011186dc4cc187a157f8c57d135208be1868462147"
+  },
+  "part-battery-aaa-magazine__v1__inverted-flat-top__fit-pf02c9-hoop5__print-inverted-flat-top.stl": {
+    "bytes": 2856584,
+    "sha256": "5acc12b8664a03cff3a4185688be7ab07887bd1009d256b60941f82019a5262d"
+  },
+  "battery-magazines__v1__cad-source-and-review.zip": {
+    "bytes": 4618085,
+    "sha256": "ff5f613265501571aaf5cf550fc384736eb4300d0a800ad631561653b419d02e"
   }
 }

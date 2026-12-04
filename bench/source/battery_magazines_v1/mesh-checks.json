@@ -1,0 +1,86 @@
+{
+  "aa": {
+    "installed_stl": {
+      "sha256": "e740512c7ede61118e469ae95917cc0e7ccd781c27af3d19155f578d5b3d6e01",
+      "watertight": true,
+      "winding_consistent": true,
+      "bodies": 1,
+      "triangles": 56954,
+      "volume_mm3": 194979.6,
+      "bounds_mm": [
+        [
+          -24.4,
+          -10.79,
+          -143.055
+        ],
+        [
+          24.4,
+          60.05,
+          5.445
+        ]
+      ]
+    },
+    "print_stl": {
+      "sha256": "f60d5599174a82922d6348d781cacd1853a8e0d1032716461e457f38eab17c9c",
+      "watertight": true,
+      "winding_consistent": true,
+      "bodies": 1,
+      "triangles": 56954,
+      "volume_mm3": 194979.6,
+      "bounds_mm": [
+        [
+          -24.4,
+          -60.05,
+          0.0
+        ],
+        [
+          24.4,
+          10.79,
+          148.5
+        ]
+      ]
+    }
+  },
+  "aaa": {
+    "installed_stl": {
+      "sha256": "b8f6831e185ac72fa6ea10011186dc4cc187a157f8c57d135208be1868462147",
+      "watertight": true,
+      "winding_consistent": true,
+      "bodies": 1,
+      "triangles": 57130,
+      "volume_mm3": 135221.6,
+      "bounds_mm": [
+        [
+          -24.4,
+          -10.79,
+          -124.055
+        ],
+        [
+          24.4,
+          54.05,
+          5.445
+        ]
+      ]
+    },
+    "print_stl": {
+      "sha256": "5acc12b8664a03cff3a4185688be7ab07887bd1009d256b60941f82019a5262d",
+      "watertight": true,
+      "winding_consistent": true,
+      "bodies": 1,
+      "triangles": 57130,
+      "volume_mm3": 135221.6,
+      "bounds_mm": [
+        [
+          -24.4,
+          -54.05,
+          0.0
+        ],
+        [
+          24.4,
+          10.79,
+          129.5
+        ]
+      ]
+    }
+  }
+}

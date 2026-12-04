@@ -31,3 +31,5 @@ The baseline host envelope explains insertion space. A changed peg fit or comple
 - Filename contains part ID, design version, role and applicable fit hash. Do not confuse a Keep vote, CAD checks, slicing and a physical test.
 
 The current MS01 v3 recoverable sampler has native P1S 0.4 / PLA print files, open channels for 20 x 10 x 3 mm magnets and loose 17 mm spacers. Load after printing and retain with removable tape; the installed mouths face down. No pause or permanent caps. Sealed v2 remains available. Physical fit and magnetic retention remain untested.
+
+Battery magazines v1 (`BATT-AA-V1`, `BATT-AAA-V1`): gravity magazines for 20 AA (2 shafts) or 36 AAA (3 shafts) cells on two peg columns, printed upside down on the flat top with local support under the pegs. Mesh-built from the released pair-upright STL; source and previews in `bench/source/battery_magazines_v1`, STL files in release `battery-magazines-v1-2026-12-04`. CAD checks only: unsliced, unprinted, physical fit and dispensing untested.

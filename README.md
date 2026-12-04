@@ -10,7 +10,7 @@
 
 Align the flat shoulder at **Y = 0.15 mm** to the holder's rear plane, embed the nub toward **+Y**, and Boolean union it into the body. Nub diameter is **6.72 mm** on the upper hook and **7.62 mm** on the lower parts. All dimensions are millimeters. Native solid exports preserve arcs and surfaces; STL/OBJ/3MF are separate tessellations. [Full integration notes](docs/pegs/integration.txt) · [Native build and validation](bench/reviews/peg-connectors-v1/BUILD.json).
 
-**[Browse all 44 holder designs](https://thereprocase.github.io/peg/gallery/current-pegs/)** · [New bench designs](https://thereprocase.github.io/peg/gallery/current-pegs/?family=new) · [36-hole screwdriver remix](https://thereprocase.github.io/peg/gallery/current-pegs/#P09-36) · [Current fit / printing rules](BENCH_HOLDERS.md).
+**[Browse all 44 holder designs](https://thereprocase.github.io/peg/gallery/current-pegs/)** · [New bench designs](https://thereprocase.github.io/peg/gallery/current-pegs/?family=new) · [AA and AAA battery magazines](bench/source/battery_magazines_v1/README.md) · [36-hole screwdriver remix](https://thereprocase.github.io/peg/gallery/current-pegs/#P09-36) · [Current fit / printing rules](BENCH_HOLDERS.md).
 
 [Finished Bondhus fan racks](https://thereprocase.github.io/peg/gallery/key-fan/finished/) — 13190 inch, 13189 metric and 33034 Torx, with editable FreeCAD, print STEP and Orca projects containing four 100% infill modifiers. The lightweight revision slices at 520 / 488 / 331 g for inch / metric / Torx in the recorded ASA profile. The chosen bed face and tested socket cuts are retained; fit scope and current slice checks are on the model page.
 

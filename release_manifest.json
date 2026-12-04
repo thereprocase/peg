@@ -3,8 +3,8 @@
   "project": "thereprocase/peg",
   "scope": "All intended tracked release files, excluding this manifest, Git metadata, caches, and review-only G-code. Current conformal files and labeled round and rectangular predecessors are preserved.",
   "hash_algorithm": "SHA-256",
-  "file_count": 3472,
-  "total_size_bytes": 1211226153,
+  "file_count": 3483,
+  "total_size_bytes": 1211364834,
   "files": [
     {
       "path": ".gitattributes",
@@ -33,8 +33,8 @@
     },
     {
       "path": "BENCH_HOLDERS.md",
-      "size_bytes": 5961,
-      "sha256": "d0dae76c7d831e1d6fc6e73fe106dedb2dcb448caf5ac72071bf0be61247f335"
+      "size_bytes": 6410,
+      "sha256": "a589c66f28cb35ce8f257d95fe5f8cbdbaeca0b2a516f758dbeb12408f6738f2"
     },
     {
       "path": "CONFORMAL_STUDY.md",
@@ -78,8 +78,8 @@
     },
     {
       "path": "README.md",
-      "size_bytes": 14500,
-      "sha256": "e3c6a98652f157d89cfe09e44a39a2d5998cbff24e172e7c72d537869cb348f2"
+      "size_bytes": 14579,
+      "sha256": "6f24ac768494dbcf3c601279162f6e7d1f9f38b69b0728784caee26e87e2df4e"
     },
     {
       "path": "ROUND_MOTION_STUDY.md",
@@ -3235,6 +3235,51 @@
       "path": "bench/reviews/tee-racks-guide40/HX05C/native-export-check.json",
       "size_bytes": 2074,
       "sha256": "bbb5816e290de30592ba7617350f1823e0cc418baa9062be570b90e5aeb8ea67"
+    },
+    {
+      "path": "bench/source/battery_magazines_v1/README.md",
+      "size_bytes": 3934,
+      "sha256": "6468a3a35442a93ba8cb7967430d715c1f7ea7a8104a4669a88f7b4ec0641da1"
+    },
+    {
+      "path": "bench/source/battery_magazines_v1/build.py",
+      "size_bytes": 14642,
+      "sha256": "371c52aff995dbaff9d9cb5ae6456a61d37b3a451f5bae2238c1583dbc4e0818"
+    },
+    {
+      "path": "bench/source/battery_magazines_v1/mesh-checks.json",
+      "size_bytes": 1702,
+      "sha256": "a4da0634da1bd6fbac67cc46f5b3e7976f11aa2c4bb164476acc39d85b491726"
+    },
+    {
+      "path": "bench/source/battery_magazines_v1/part-battery-aa-magazine__v1__inverted-flat-top__fit-pf02c9-hoop5__preview.png",
+      "size_bytes": 24346,
+      "sha256": "7cdb7d79f51445bd24f2c1526a36a71cc7b37d71681ade06806f5d76bab31f94"
+    },
+    {
+      "path": "bench/source/battery_magazines_v1/part-battery-aa-magazine__v1__inverted-flat-top__fit-pf02c9-hoop5__print-preview.png",
+      "size_bytes": 23349,
+      "sha256": "24679dd3e5fc666bfdd08707931e251faeaf8f589a05923d312918a92d309648"
+    },
+    {
+      "path": "bench/source/battery_magazines_v1/part-battery-aaa-magazine__v1__inverted-flat-top__fit-pf02c9-hoop5__preview.png",
+      "size_bytes": 26914,
+      "sha256": "87a874f97c6d583a573af5776aa4c2902dad3dc7ebb325a145b4dcd4e4b0a476"
+    },
+    {
+      "path": "bench/source/battery_magazines_v1/part-battery-aaa-magazine__v1__inverted-flat-top__fit-pf02c9-hoop5__print-preview.png",
+      "size_bytes": 25712,
+      "sha256": "ecf6b67eb98520e239bdb651328dc09a2b9b405b07667334a8ca7c41df3df468"
+    },
+    {
+      "path": "bench/source/battery_magazines_v1/render_previews.py",
+      "size_bytes": 4791,
+      "sha256": "3976cbe86df817b4f9ef39148f494c9dedb0ee4024a13d99003ef490a2458234"
+    },
+    {
+      "path": "bench/source/battery_magazines_v1/report.json",
+      "size_bytes": 5126,
+      "sha256": "2c38b0512debb07d2f73147160e101e8e5a8403d1649234c28bde486bbfd5521"
     },
     {
       "path": "bench/source/bespoke_tools_v1/PRINT-DESIGN-RULES.md",
@@ -16403,8 +16448,8 @@
     },
     {
       "path": "docs/index.html",
-      "size_bytes": 10708,
-      "sha256": "9e404b7396090606516156e1bdeb7197e9e43b2471714325f65403abd7c59dc0"
+      "size_bytes": 10894,
+      "sha256": "f34ec5b5a24f1124a0943d47fc5da7e64c247890d3bf308059cbb59127cc9059"
     },
     {
       "path": "docs/pegs/bearing-locator.glb",
@@ -16540,6 +16585,11 @@
       "path": "publication/add_new_designs.py",
       "size_bytes": 9736,
       "sha256": "bb2c18d15512602d4f5a83153baa85ce9631957a162451fe2ba80c4d4d9a6d5a"
+    },
+    {
+      "path": "publication/battery-magazines-v1.md",
+      "size_bytes": 1966,
+      "sha256": "c67b71e395901ca9da772971f61e9b2d89f9c2318cf9201f375474d5b3593ad9"
     },
     {
       "path": "publication/bespoke-tools-v1-additions.json",
@@ -16732,6 +16782,11 @@
       "sha256": "7e69fa6c88f70c341afbaa9946de9a7ed0c26ed88a0b2a3ccfc121fe89b38a93"
     },
     {
+      "path": "publication/package_battery_magazines.py",
+      "size_bytes": 4507,
+      "sha256": "734146dd43448416b65d4710e1235343b3f345c0b33cb14086c245bbba4dd9e7"
+    },
+    {
       "path": "publication/package_bespoke_cad.py",
       "size_bytes": 2220,
       "sha256": "aa3b330c974c9723b525981923f255dec26697f768a491a1eecbb3cb3430c77b"
@@ -16778,8 +16833,8 @@
     },
     {
       "path": "publication/release-assets.json",
-      "size_bytes": 115506,
-      "sha256": "fc309f1d4bae09420609d40bb7e1ba45dac05c4acedeb3c5fa0c34d941e65f1d"
+      "size_bytes": 116484,
+      "sha256": "60e7d79bcd29c6f1d05f09a3ea20ff3d940351484f8e2c024027e499d7663076"
     },
     {
       "path": "publication/release-downloads.json",
